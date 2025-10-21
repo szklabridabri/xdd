@@ -1,0 +1,22 @@
+{
+  "name": "video-platform-backend",
+  "version": "1.0.0",
+  "description": "A web application for publishing and managing videos with user accounts, likes, and comments.",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "multer": "^1.4.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
